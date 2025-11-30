@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Portfolio - Sir Zeal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="navbar">
+        <div class="nav-brand">Sir Zeal</div>
+        <div class="nav-toggle" id="navToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <div class="nav-links" id="navLinks">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#experience">Experience</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+            <a href="#testimonials">Testimonials</a>
+        </div>
+    </div>
+
+    <div class="container" id="home">
+        <div class="profile">
+            <img src="images/logooo.png" alt="Sir Zeal">
+            <h1>Sir Zeal</h1>
+            <p>Data Analyst| Web Developer|Graphic Designer | Kiswahili & Geography Teacher | Communication Skills Tutor.</p>
+            <p>I build modern, responsive web apps with clean UI and smooth experiences that feel intuitive, fast, and delightful to use.</p>
+            <div class="social">
+                <a href="#">🐦</a>
+                <a href="#">📸</a>
+                <a href="#">🎥</a>
+            </div>
+            <button class="btn">Explore My Projects</button>
+            <button class="btn">Download My CV</button>
+        </div>
+        <div class="quick-stats">
+            <div><strong>2+ Years</strong> Experience</div>
+            <div><strong>HTML/CSS</strong> 3.5/5</div>
+            <div><strong>1+</strong> Projects</div>
+        </div>
+    </div>
+
+    <section id="about">
+        <div class="about-container">
+            <h2>About Me</h2>
+            <div class="about-section">
+                <h3>Who I Am</h3>
+                <p>I am Sir Zeal, a passionate data analyst and web developer with over 2 years of experience. Beyond coding, I am dedicated to education as a Kiswahili and Geography teacher, and I also tutor communication skills. My journey in tech and education drives me to create impactful solutions that blend creativity with functionality above all am a legendary graphic designer.</p>
+                
+                <h3>My Approach</h3>
+                <p>My approach to development is user-centered and interative. I prioritize clean code, responsive design, and seamless user experiences. I leverage modern frameworks and tools to build scalable applications, always collaborating with stakeholders to ensure the end product aligns with their vision and needs.</p>
+                
+                <h3>Personal Info</h3>
+                <p><strong>Age:</strong> 23 | <strong>Location:</strong> Nairobi, Kenya | <strong>Email:</strong> jackzeal56@gmail.com | <strong>Phone:</strong> +254702525643</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="projects-section" id="projects">
+        <h2>My Projects</h2>
+        <div class="project-card" onclick="alert('View MindSpace details')">MindSpace - Mental Health App</div>
+        <div class="project-card" onclick="alert('c:\Users\User\Desktop\Zeal Cleaning Site')">Cleaning Services Site</div>
+        <div class="project-card" onclick="alert('View Brand Carousel details')">Brand Carousel Tool</div>
+    </div>
+
+    <div class="stats-board" id="stats">
+        <div><strong>Code Commits:</strong> 150+</div>
+        <div><strong>Lines of Code:</strong> 10K+</div>
+        <div><strong>Projects Live:</strong> 3</div>
+    </div>
+
+    <section id="contact">
+        <div class="contact-container">
+            <div class="content">
+                <div class="contact-links">
+                    <h3>Find Me Online</h3>
+                    <a href="#"><i>📊</i> GitHub - Explore my code projects</a>
+                    <a href="#"><i>🔗</i> LinkedIn - Let's connect professionally</a>
+                    <a href="#"><i>📸</i> Instagram - My visual journal & life updates</a>
+                    <a href="#"><i>🐦</i> Twitter - Random thoughts & dev tweets</a>
+                </div>
+                <div class="contact-form active">
+                    <h2>Contact Me</h2>
+                    <p>Reach out to me via form, social media, or support platforms</p>
+                    <form>
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="email" placeholder="Your Email" required>
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                        <button type="submit">Send</button>
+                    </form>
+                    <button class="btn" id="supportBtn">Support Me</button>
+                </div>
+                <div class="qr-container">
+                    <h2>Support Me</h2>
+                    <p>If my work has helped or inspired you, consider supporting me by scanning the QR code below or using the link in my bio</p>
+                    <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=07002525643" alt="QR Code for M-Pesa 07002525643">
+                    <button class="btn" id="contactBtn">Contact Me</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials">
+        <div class="testimonials-container active">
+            <h2>Testimonials</h2>
+            <p>Share your testimonial with us</p>
+            <div class="testimonial-list">
+                <div class="testimonial-item"><img src="images/pexels-chloekalaartist-1043474.jpg" alt="User"><span>James - Great developer!</span></div>
+                <div class="testimonial-item"><img src="images/pexels-itay-verchik-1150587-16969901.jpg" alt="User"><span>Lodwin - Excellent tutor!</span></div>
+                <div class="testimonial-item"><img src="images/icon-removebg-preview.png" alt="User"><span>Zeal - Tutor altering teaching!</span></div>
+            </div>
+            <form id="testimonialForm">
+                <input type="text" placeholder="Full Name" required>
+                <input type="email" placeholder="Email" required>
+                <textarea placeholder="Testimonial" rows="3" required></textarea>
+                <p>Testimonial must be at least 10 characters.</p>
+                <button type="button" id="addTestimonial">+ Add Testimonial</button>
+                <button type="button" id="cancelTestimonial">Cancel</button>
+            </form>
+            <div class="comment-section">
+                <textarea placeholder="Leave a comment..." id="commentInput"></textarea>
+                <button type="button" id="submitComment">Submit Comment</button>
+            </div>
+        </div>
+        <div class="thank-you-popup" id="thankYouPopup">
+            <h3>Thank You!</h3>
+            <p>Your testimonial/comment has been received. We appreciate your feedback!</p>
+            <button onclick="document.getElementById('thankYouPopup').classList.remove('active')">Close</button>
+        </div>
+    </section>
+    
+    <footer>
+        <p>&copy; 2025 Zeal Official portfolio. All rights reserved. | Designed by Zeal</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
